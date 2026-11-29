@@ -19,16 +19,16 @@ body{
 
 /* Individual div boxes */
 .project-box {
-    background-color: #ccf5db;
+    background-color: #f4f4f4;
     padding: 20px;
-    border: 2px solid #7ce6a3;
+    border: 2px solid #88f6d5;
     border-radius: 8px;
     flex: 1 1 180px;
  }
 
  /* Headings inside each box */
  .project-box h3 {
-    color: #166534;
+    color: #056853;
     margin-top: 0;
  }
 

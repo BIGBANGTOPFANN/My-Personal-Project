@@ -70,7 +70,7 @@ p {
     flex-direction: row;
     justify-content: flex-start;
     align-items: flex-start;
-    gap: 90px;
+    gap: px;
 }
 
 .lists-container > div {

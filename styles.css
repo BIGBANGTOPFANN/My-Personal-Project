@@ -54,12 +54,12 @@ button{
 button{
     background-color: rgb(244, 119, 138);
     padding: 10px;
-    border: 2px solid white;
+    border: 2px solid rgb(255, 158, 158);
     border-radius: 4px;
     height: 70px;
     width: 900px;
-    color: palevioletred;
-    font-size: 9px;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
     cursor: pointer;
 }
 p {
